@@ -1,0 +1,20 @@
+[
+  {
+    "id": "med_01",
+    "description": "User 'Sarah_Dev' reports: 'The production API is returning 500 errors for all /auth endpoints. This is blocking our entire team.'",
+    "ground_truth": {
+      "category": "Technical",
+      "priority": 0.9,
+      "refund": 0.0
+    }
+  },
+  {
+    "id": "med_02",
+    "description": "User 'Mike_SmallBiz' says: 'I was promised a 10% loyalty discount on my monthly subscription of $100, but I don't see it on my invoice.'",
+    "ground_truth": {
+      "category": "Billing",
+      "priority": 0.6,
+      "refund": 10.0
+    }
+  }
+]

@@ -1,0 +1,7 @@
+name: "openenv-task-v1"
+version: "1.0.0"
+description: "Real-world tech support triage environment."
+entrypoint: "src.main:app"
+tasks:
+  - id: "billing_001"
+    difficulty: "hard"

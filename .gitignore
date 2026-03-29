@@ -1,0 +1,23 @@
+# Python Environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# OpenEnv specific (If any temporary files are generated)
+.openenv/
+*.log
+
+# Project specific
+data/temp_*.json

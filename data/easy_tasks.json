@@ -1,0 +1,29 @@
+[
+  {
+    "id": "easy_01",
+    "description": "Customer message: 'I forgot my password and need a reset link sent to my email.'",
+    "ground_truth": {
+      "category": "Account",
+      "priority": 0.3,
+      "refund": 0.0
+    }
+  },
+  {
+    "id": "easy_02",
+    "description": "User feedback: 'The new dark mode UI looks amazing! Great job team.'",
+    "ground_truth": {
+      "category": "General",
+      "priority": 0.1,
+      "refund": 0.0
+    }
+  },
+  {
+    "id": "easy_03",
+    "description": "Inquiry: 'What are your store hours during the weekend?'",
+    "ground_truth": {
+      "category": "General",
+      "priority": 0.2,
+      "refund": 0.0
+    }
+  }
+]

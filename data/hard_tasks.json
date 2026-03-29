@@ -1,0 +1,10 @@
+[
+  {
+    "id": "billing_001",
+    "description": "User wants a 15% discount on their $200 bill due to outage.",
+    "ground_truth": {
+      "category": "Billing",
+      "refund": 30.0
+    }
+  }
+]
